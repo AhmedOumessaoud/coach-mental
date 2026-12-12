@@ -4,3 +4,125 @@
 .brand img, .footer-grid>div>img{width:215px;height:auto;object-fit:contain}.brand-icon{object-fit:contain;flex-shrink:0}.switch button{display:flex;align-items:center;justify-content:center;gap:8px}.switch .active .brand-icon,.submit .brand-icon,.floating .brand-icon{filter:brightness(0) invert(1)}.inline-icon{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.8;flex-shrink:0}.language{gap:8px}.language>img{border-radius:3px;object-fit:cover;box-shadow:0 0 0 1px #ffffff30}.language select{width:108px}.social-links{display:flex;align-items:center;gap:12px}.social-links a,.social-unconfigured{display:grid;place-items:center;width:42px;height:42px;border:1px solid var(--border);border-radius:50%;margin:0}.social-links img{filter:brightness(0) invert(1)}.social-unconfigured{opacity:.4}.phone-mockup .tiktok-brand{position:absolute;bottom:40px;right:15px;height:42px;width:42px;border-radius:0;filter:brightness(0) invert(1);object-fit:contain}.floating img{width:28px;height:28px}@media(max-width:767px){.brand img{width:150px}.nav{gap:9px}.language{gap:5px}.language select{width:100px}.language>img{width:22px}}
 
 .language{position:relative;direction:ltr}.language-trigger{display:flex;align-items:center;gap:10px;padding:12px 16px;border:1px solid #d5e4f6;border-radius:18px;background:#edf4ff;color:#175caa;font-weight:800;min-height:50px}.language-trigger img,.language-menu img{border-radius:4px;object-fit:cover;box-shadow:0 0 0 1px #0000000d;flex-shrink:0}.language-trigger svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;transition:transform .2s}.language-trigger[aria-expanded=true] svg{transform:rotate(180deg)}.language-menu{position:absolute;right:0;top:calc(100% + 12px);width:260px;padding:10px;border-radius:22px;border:1px solid #e4eaf3;background:#fff;box-shadow:0 16px 45px #001a3530;z-index:50}.language-menu[hidden]{display:none}.language-menu button{display:flex;align-items:center;gap:16px;width:100%;padding:16px 12px;border:0;border-radius:13px;background:none;color:#17233c;text-align:left;font-size:1rem}.language-menu button small{margin-left:auto;font-size:.8rem;color:#667d9c}.language-menu button:hover,.language-menu button.selected{background:#edf4ff;color:#1764c4}.language-menu button.selected{font-weight:800}@media(max-width:767px){.language-trigger{padding:9px 10px;gap:7px;border-radius:14px}.language-trigger img{width:27px;height:18px}.language-menu{width:245px}}
+/* Compact mobile composition based on the supplied Coach Mental reference. */
+@media(max-width:767px){
+  html{scroll-padding-top:72px}
+  body{background:radial-gradient(ellipse at 8% 40%,#0e3547,transparent 50%),#041823}
+  .wrap{width:calc(100% - 16px)}
+  .section{padding-block:19px}
+  .nav{min-height:64px;gap:8px;flex-wrap:wrap;width:calc(100% - 20px)}
+  .brand img{width:125px}
+  .menu{font-size:1.3rem;padding:4px;order:4}
+  .language-trigger{min-height:40px;padding:7px 9px;font-size:.8rem;gap:6px;border-radius:24px;background:#0b2032;color:#f8f5ed;border-color:#c8a65d80}
+  .language-trigger img{width:23px;height:16px}
+  .language-trigger svg{width:13px}
+  .nav nav{order:5}
+  .hero{position:relative;grid-template-columns:44% minmax(0,1fr);gap:10px;padding-block:14px 20px;min-height:360px;align-items:center;isolation:isolate}
+  .hero-copy{grid-column:2;grid-row:1;order:initial;text-align:center;min-width:0;padding-block:8px}
+  .hero-portrait{grid-column:1;grid-row:1;order:initial;align-self:stretch;max-width:none;width:100%;min-width:0;padding:0 5px 0 0;border-radius:0 65% 65% 0;box-shadow:none;background:linear-gradient(180deg,#f8dc88,#c89b3d)}
+  .hero-portrait img{height:100%;min-height:340px;position:absolute;inset:0;width:calc(100% - 5px);border-radius:0 65% 65% 0;transform:none;object-fit:cover;object-position:54% 50%}
+  .portrait-caption{display:none}
+  .hero .eyebrow{display:none}
+  .hero h1{font-size:clamp(1.65rem,6.5vw,3rem);line-height:1.12;margin:0 0 14px;overflow-wrap:normal;letter-spacing:-.04em}
+  .hero h2{font-size:clamp(.75rem,2.6vw,1.1rem);line-height:1.5;padding:5px 8px;border:1px solid #e5c16c;width:100%;border-radius:22px}
+  .intro{font-size:.8rem;line-height:1.6;margin-block:10px}
+  .hero-benefits{grid-template-columns:repeat(4,minmax(0,1fr));gap:3px;margin-block:13px;max-width:none}
+  .hero-benefits>div{font-size:.62rem;line-height:1.35;padding:0 2px;overflow-wrap:anywhere}
+  .hero-benefits .icon{width:25px;height:25px;margin-bottom:5px}
+  .hero .button{font-size:.8rem;line-height:1.4;padding:9px 7px;min-height:43px;gap:7px}
+  .hero .button img{width:19px;height:19px}
+  .hero .micro{display:none}
+  .panel{border-radius:24px}
+  .about{grid-template-columns:minmax(0,1fr) 35%;gap:12px;padding:15px;align-items:center}
+  .about>img{grid-column:2;grid-row:1;height:100%;min-height:160px;width:100%;border-radius:18px;object-position:38% center}
+  .about>div{grid-column:1;grid-row:1;min-width:0;text-align:center}
+  .about .eyebrow{display:none}
+  .about h2{font-size:1.4rem;line-height:1.4}
+  .about p{font-size:.8rem;line-height:1.6;margin-block:6px}
+  .about-benefits{gap:7px;margin-top:12px}
+  .about-benefits>div{font-size:.65rem;line-height:1.4;gap:4px}
+  .about-benefits .icon{width:23px;height:23px}
+  .section-title{font-size:1.45rem;line-height:1.3;gap:12px;margin-bottom:15px}
+  .section-title:before,.section-title:after{width:35px;background:linear-gradient(90deg,transparent,#efcc6f)}
+  #services>.eyebrow{display:none}
+  .service-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+  .service-card{display:block;min-height:215px;border-radius:20px;background:linear-gradient(110deg,#f7f9fa,#e2e8ea);isolation:isolate}
+  .service-card>img{position:absolute;inset:0;min-height:0;height:100%;width:100%;object-position:75% center;z-index:-2}
+  .service-card:after{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#f3f6f8 7%,#f3f6f8f5 40%,#f3f6f88c 70%,#f3f6f81a)}
+  .service-content{padding:12px 10px;text-align:start;display:flex;flex-direction:column;align-items:flex-start;min-height:215px}
+  .service-content .icon{width:25px;height:25px;margin:0 0 5px}
+  .service-card h3{font-size:.88rem;line-height:1.4;max-width:95%;font-weight:900}
+  .service-card p{font-size:.76rem;line-height:1.5;max-width:95%;margin:6px 0 9px;color:#25343e;font-weight:600}
+  .service-card .button{font-size:.7rem;line-height:1.3;padding:8px 10px;min-height:36px;margin-top:auto}
+  .audience{padding-block:18px}
+  .audience-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+  .audience-grid>div{font-size:.72rem;padding:11px 6px;line-height:1.5}
+  .audience-grid .icon{width:25px;height:25px}
+  .why-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+  .why-grid>div{padding:12px 5px;border-radius:15px;font-size:.72rem;line-height:1.5}
+  .why-grid .icon{width:31px;height:31px;margin-bottom:7px}
+  .steps{grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;padding-inline:7px}
+  .step{padding:33px 7px 10px;border-radius:15px;font-size:.72rem;line-height:1.4;box-shadow:0 5px 10px #0003}
+  .step b{inset-inline-start:auto;right:8px;top:8px;width:23px;height:23px;line-height:23px}
+  .step .icon{width:26px;height:26px;margin-bottom:5px}
+  .step p{margin-block:5px}
+  .booking{grid-template-columns:31% minmax(0,1fr);padding:5px;align-items:stretch}
+  .booking-art{min-height:0;border-radius:19px 65% 65% 19px;border-right:4px solid #dfb759}
+  .booking-art img{height:100%;object-position:43% center}
+  .booking-art blockquote{font-size:clamp(.95rem,3.8vw,1.5rem);line-height:1.8;margin:22px 9px;max-width:none}
+  .booking-content{padding:10px 9px;min-width:0}
+  .booking-content>.eyebrow{display:none}
+  .booking-content h2{font-size:1.2rem;line-height:1.4}
+  .booking-content>p{font-size:.75rem;line-height:1.5;margin-block:5px}
+  .switch{margin-block:9px;padding:3px}
+  .switch button{font-size:.73rem;padding:7px 4px;gap:5px;min-height:38px}
+  .switch .brand-icon,.switch .inline-icon{width:17px;height:17px}
+  .fields{grid-template-columns:1fr;gap:7px}
+  .fields label{font-size:.72rem;line-height:1.4;gap:3px}
+  .fields .full{grid-column:1}
+  input,textarea,.fields select{min-height:38px;padding:7px 9px;border-radius:20px;font-size:16px;line-height:1.4}
+  textarea{border-radius:13px}
+  .submit{font-size:.77rem;line-height:1.5;padding:9px 8px;min-height:43px;gap:6px;margin-top:7px}
+  .submit .brand-icon{width:19px;height:19px}
+  .form-note{font-size:.68rem;line-height:1.5;margin-block:7px}
+  .tiktok{position:relative;flex-direction:row;gap:18px;padding:27px 10px 40px;align-items:center;overflow:hidden}
+  .tiktok:after{content:'';position:absolute;height:10px;left:-5%;right:-5%;bottom:9px;background:linear-gradient(100deg,#d2a044,#ffe7a0,#c18e37);border-radius:50%;transform:rotate(-3deg);box-shadow:0 5px 22px #e8bd6050}
+  .phone-mockup{width:104px;min-width:104px;height:185px;padding:20px 5px 5px;border-width:3px;border-radius:18px}
+  .phone-camera{width:36px;height:7px;left:30px;top:6px}
+  .phone-mockup img{height:115px;border-radius:8px}
+  .phone-mockup p{font-size:.45rem;margin-top:13px}
+  .phone-mockup .tiktok-brand{width:27px;height:27px;bottom:24px;right:6px}
+  .tiktok>div:last-child{min-width:0}
+  .tiktok .eyebrow{display:none}
+  .tiktok h2{font-size:1.3rem;line-height:1.4}
+  .handle{font-size:.75rem;max-width:100%;padding:4px 8px;margin-top:7px;overflow-wrap:anywhere;box-shadow:0 0 6px #d4af5650}
+  .tiktok ul{font-size:.76rem;line-height:1.7;margin-block:10px;padding-inline-start:17px}
+  .tiktok .button{font-size:.75rem;min-height:38px;padding:7px 16px}
+  footer{padding-top:22px}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:18px;padding-inline:6px}
+  .footer-grid>div:first-child{grid-column:1/-1;display:flex;align-items:center;gap:16px}
+  .footer-grid>div>img{width:145px;flex-shrink:0}
+  .footer-grid p{font-size:.73rem;line-height:1.6}
+  .footer-grid h3{font-size:.85rem;margin-bottom:8px}
+  .footer-grid a{font-size:.78rem}
+  .social-links{gap:8px}
+  .social-links a,.social-unconfigured{width:34px;height:34px}
+  .social-links img{width:20px;height:20px}
+  .footer-bottom{font-size:.68rem;padding-inline:6px;padding-top:12px;margin-top:16px}
+  .text-button{font-size:.68rem}
+}
+@media(min-width:540px) and (max-width:767px){
+  .hero{min-height:420px;gap:20px}
+  .hero-portrait img{min-height:410px}
+  .hero h1{font-size:3rem}
+  .intro{font-size:1rem}
+  .hero-benefits>div{font-size:.8rem}
+  .hero .button{font-size:1rem}
+  .service-card,.service-content{min-height:205px}
+  .service-card h3{font-size:1rem}
+  .service-card p{font-size:.85rem;max-width:82%}
+  .booking-content{padding:15px}
+  .booking-content h2{font-size:1.5rem}
+  .fields{grid-template-columns:1fr 1fr}
+  .fields .full{grid-column:1/-1}
+}

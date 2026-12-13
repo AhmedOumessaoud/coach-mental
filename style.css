@@ -87,3 +87,12 @@
  .service-book{background:#dfbd77;box-shadow:none}
  .mobile-dock a.active:after{box-shadow:none}
 }
+/* Dedicated mobile logo; the desktop lockup keeps its existing layout. */
+.mobile-logo{display:none}
+@media(max-width:767px){
+ .brand>.brand-emblem,.brand>.brand-wordmark,.footer-brand>.brand-emblem,.footer-brand>.brand-wordmark{display:none}
+ .brand>.mobile-logo{display:block;width:clamp(145px,43vw,218px)!important;max-width:100%;height:auto!important;object-fit:contain}
+ .footer-brand>.mobile-logo{display:block;width:100%!important;max-width:160px;height:auto!important;object-fit:contain}
+ .brand{min-width:0;max-width:calc(100% - 128px)}
+ .footer-brand{width:100%;min-width:0}
+}

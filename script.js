@@ -78,8 +78,8 @@ const bookingStepIcon=i=>i===0?icon('clipboard'):i===1?`<div class="step-contact
 // Short mobile copy keeps the hero readable without breaking words into fragments.
 const heroMobileCopy={
  fr:{subtitle:'Vers une vie meilleure, étape par étape',intro:'Un accompagnement concret pour développer votre potentiel, renforcer votre confiance et avancer vers vos objectifs.',benefits:['Vos objectifs','Votre mentalité','Évolution personnelle','Confiance en soi']},
- en:{subtitle:'A better life, one step at a time',intro:'Practical personal coaching to develop your potential, build confidence and move towards your goals.',benefits:['Your goals','Your mindset','Personal growth','Your confidence']},
- es:{subtitle:'Una vida mejor, paso a paso',intro:'Un acompañamiento práctico para desarrollar tu potencial, reforzar tu confianza y avanzar hacia tus objetivos.',benefits:['Tus objetivos','Tu mentalidad','Crecimiento personal','Confianza']}
+ en:{subtitle:'A better life, one step at a time',intro:'Practical personal coaching to develop your potential, build confidence and move towards your goals.',benefits:['Your goals','Your mindset','Personal growth','Self belief']},
+ es:{subtitle:'Una vida mejor, paso a paso',intro:'Un acompañamiento práctico para desarrollar tu potencial, reforzar tu confianza y avanzar hacia tus objetivos.',benefits:['Tus metas','Tu enfoque','Avance personal','Confianza']}
 };
 content.en.benefits=['Reach your goals','Develop your mindset','Personal development','Build confidence'];
 content.es.benefits=['Alcanza tus objetivos','Desarrolla tu mentalidad','Desarrollo personal','Refuerza tu confianza'];
@@ -88,6 +88,8 @@ function renderHeroCopy(){
  for(const [selector,key] of [['.hero-copy h2','subtitle'],['.hero-copy .intro','intro']]){
   document.querySelector(selector).innerHTML='<span class="hero-desktop">'+t(key)+'</span><span class="hero-mobile">'+mobile[key]+'</span>';
  }
+ const label={fr:'R\u00e9servez votre s\u00e9ance',en:'Book your session',es:'Reserva tu sesi\u00f3n'}[lang];
+ document.querySelector('.hero>.button>span').innerHTML='<span class="hero-desktop">'+t('bookNow')+'</span><span class="hero-mobile">'+label+'</span>';
 }
 
 let lang='en',mode='whatsapp';

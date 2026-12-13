@@ -42,6 +42,12 @@ content.fr.steps=['Choisissez le service adapté','Envoyez votre demande de rés
 // Local vector artwork: gold accents and dark outlines follow the reference UI.
 keys.push('headerBook');texts.fr.push('Réserver une séance');texts.en.push('Book a session');texts.es.push('Reservar una sesión');
 for(const l of ['en','fr','es'])texts[l][keys.indexOf('legalText')]+=' ? '+COACH_EMAIL;
+
+keys.push('footerAbout','footerContact','legalNotice','legalNoticeText','footerRights');
+texts.fr.push('Accompagnement personnalisé pour développer votre potentiel, renforcer votre confiance et atteindre vos objectifs.','Me contacter','Mentions légales','Coach Mental — Coaching mental et développement personnel et professionnel. Contact : '+COACH_EMAIL+' — +34 661 30 16 96. Toute demande de réservation doit être confirmée par le coach.','Coach Mental. Tous droits réservés.');
+texts.en.push('Personal coaching to develop your potential, strengthen your confidence and help you reach your goals.','Contact me','Site information','Coach Mental — Mental coaching and personal and professional development. Contact: '+COACH_EMAIL+' — +34 661 30 16 96. All booking requests require confirmation by the coach.','Coach Mental. All rights reserved.');
+texts.es.push('Acompañamiento personal para desarrollar tu potencial, reforzar tu confianza y alcanzar tus objetivos.','Contacta conmigo','Información del sitio','Coach Mental — Coaching mental y desarrollo personal y profesional. Contacto: '+COACH_EMAIL+' — +34 661 30 16 96. Todas las solicitudes de reserva deben ser confirmadas por el coach.','Coach Mental. Todos los derechos reservados.');
+
 const iconArtwork={
  chart:'<path d="M4 27h24"/><path d="M5 27V17h5v10m4 0V11h5v16m4 0V4h5v23" fill="GOLD"/><path d="m5 12 9-5 6 1 7-6m-5 0h5v5"/>',
  lotus:'<path d="M16 28C5 27 2 19 3 11c6 0 11 5 13 10 2-5 7-10 13-10 1 8-2 16-13 17Z"/><path d="M16 28C8 21 8 10 16 3c8 7 8 18 0 25Z"/><path d="M16 28C7 29 3 27 1 23m15 5c9 1 13-1 15-5"/>',
@@ -67,6 +73,12 @@ const iconArtwork={
  infinity:'<path d="M16 16c-5-8-13-8-13 0s8 8 13 0 13-8 13 0-8 8-13 0Z" fill="GOLD"/><path d="M16 16c-5-5-10-5-10 0s5 5 10 0 10-5 10 0-5 5-10 0Z"/>',
  chat:'<path d="M2 3h28v21H12l-10 7Z"/><path d="M7 9h18M7 15h14"/>'
 };
+Object.assign(iconArtwork,{
+ link:'<path d="m12 20 8-8M10 23l-2 2a5 5 0 0 1-7-7l8-8a5 5 0 0 1 7 0m6-1 2-2a5 5 0 0 1 7 7l-8 8a5 5 0 0 1-7 0"/>',
+ bubbles:'<path d="M24 17c4-2 7-5 7-9 0-4-5-7-11-7-5 0-9 3-10 6M2 25l2-5C-2 8 18 3 24 13c5 8-8 16-16 11Z"/><path d="M10 15h1m4 0h1m4 0h1"/>',
+ document:'<path d="M6 2h14l7 7v21H6Z"/><path d="M20 2v8h7M11 15h11m-11 5h11m-11 5h8"/>',
+ external:'<path d="M19 3h10v10M29 3 14 18M13 6H4v23h23v-9"/>'
+});
 let iconSequence=0;
 const icon=name=>{
  const id='icon-gold-'+(++iconSequence);
@@ -148,3 +160,9 @@ if('IntersectionObserver' in window){const dockObserver=new IntersectionObserver
 // Keep the compact form labels readable until the visitor enters a value.
 for(const field of form.querySelectorAll('input,select,textarea')){const update=()=>field.closest('label').classList.toggle('has-value',Boolean(field.value));field.addEventListener('input',update);field.addEventListener('change',update);update();}
 document.addEventListener('click',e=>{if(e.target.closest('[data-service]'))form.elements.service.dispatchEvent(new Event('change'));});
+
+document.querySelectorAll('[data-footer-icon]').forEach(el=>el.innerHTML=icon(el.dataset.footerIcon));
+const mentionsDialog=document.querySelector('#mentions-dialog');
+document.querySelector('#mentions-open').addEventListener('click',()=>mentionsDialog.showModal());
+mentionsDialog.querySelector('.close').addEventListener('click',()=>mentionsDialog.close());
+mentionsDialog.addEventListener('click',e=>{if(e.target===mentionsDialog)mentionsDialog.close()});

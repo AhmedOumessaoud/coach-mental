@@ -228,3 +228,76 @@
  #booking .submit{min-height:65px;margin-top:24px;font-size:1.1rem;padding-inline:22px}#booking .submit>.brand-icon,#booking .submit>.inline-icon{width:34px;height:34px}#booking .submit:after{font-size:2rem}
  #booking #booking-form>.form-note{font-size:.87rem;padding:14px 15px 14px 43px;margin-top:22px}#booking #booking-form>.form-note:before{top:15px;left:15px;width:20px;height:20px;font-size:.95rem}
 }
+/* Complete footer: full brand logo, quick links and verified contact details. */
+.footer-wave{display:block;height:135px;margin-top:-15px;background:#031724 url('assets/images/footer-gold-wave.webp') center 78%/cover no-repeat;pointer-events:none}
+.site-footer{position:relative;margin:0 0 25px;padding:25px 0 24px;border:0;border-bottom:2px solid #cda14b;border-radius:0 0 45px 45px;background:radial-gradient(ellipse at 15% 100%,#18313a90,transparent 44%),linear-gradient(#031724ed,#011723f5),url('assets/images/header-atmosphere.webp') center/cover;box-shadow:0 9px 30px #0002}
+.footer-main{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,.82fr) minmax(0,1.23fr);gap:37px;align-items:start;padding-block:8px 29px}
+.footer-identity{min-width:0;padding-right:27px;border-right:1px solid #b99a5255}
+.footer-full-logo{display:block;max-width:285px}
+.footer-full-logo img{display:block;width:100%;height:auto;object-fit:contain}
+.footer-tagline{font-size:1rem;line-height:1.35;margin:6px 0 0;color:#eff4f6;font-weight:450;max-width:285px}
+.footer-gold-rule{display:block;width:100px;height:3px;margin:25px auto 22px;border-radius:3px;background:linear-gradient(90deg,#af7a24,#ffe898,#bd8b32)}
+.footer-about{font-size:1.02rem;line-height:1.65;font-weight:450;margin:0;color:#e9eff3;max-width:320px}
+.footer-quick,.footer-contact{min-width:0}
+.footer-quick{padding-right:23px;border-right:1px solid #b99a5255}
+.site-footer h3{display:flex;align-items:center;gap:12px;margin:3px 0 22px;font-size:1.55rem;line-height:1.25;letter-spacing:-.025em;color:#fff;font-weight:800;text-align:left}
+.site-footer [data-footer-icon]{display:block;flex-shrink:0}
+.site-footer [data-footer-icon]>.icon{width:31px;height:31px;margin:0;color:#e9bc59;filter:none;--icon-paper:#082230}
+.footer-quick>a{display:flex;align-items:center;gap:13px;min-height:44px;margin:0 0 14px;font-size:1.05rem;line-height:1.4;color:#e8f0f5;font-weight:450;transition:color .2s}
+.footer-quick>a:last-child{margin-bottom:0}
+.footer-quick>a:hover,.footer-mail-row:hover{color:#f3ce7b}
+.footer-quick>a [data-footer-icon]>.icon{width:29px;height:29px}
+.footer-phone-row{display:flex;align-items:center;gap:12px;margin:0 0 23px}
+.footer-wa{display:grid;place-items:center;flex-shrink:0;width:43px;height:43px;background:#0fa148;border-radius:50%;border:1px solid #def8dfb0;box-shadow:0 1px 6px #0ba84d30}
+.footer-wa img{width:33px;height:33px;object-fit:contain}
+.footer-phone{display:block;min-width:0;padding:8px 13px;border:2px solid #e4bc61;border-radius:30px;font-size:1.42rem;line-height:1.25;font-weight:800;letter-spacing:-.025em;white-space:nowrap;box-shadow:0 0 9px #e8c26928;color:#fff}
+.footer-mail-row{display:flex;align-items:center;gap:13px;min-width:0;margin-bottom:23px;font-size:1.02rem;line-height:1.5;color:#e8f0f5}
+.footer-mail-row>span:last-child{min-width:0;overflow-wrap:anywhere}
+.footer-tiktok-row{display:flex;align-items:flex-start;gap:13px}
+.footer-tiktok-icon{width:37px;height:41px;object-fit:contain;flex-shrink:0;margin-top:8px;filter:brightness(0) invert(1) drop-shadow(1px 0 #ff2458) drop-shadow(-1px 0 #2ce4ed)}
+.footer-tiktok-row>div{min-width:0}
+.footer-tiktok-row p{font-size:1rem;line-height:1.4;margin:0 0 9px;color:#f1f5f7}
+.footer-tiktok-row a{display:inline-flex;align-items:center;gap:8px;max-width:100%;padding:7px 12px;border:1.5px solid #d8ad51;border-radius:28px;color:#f4cc71;font-size:.96rem;line-height:1.3;font-weight:750;letter-spacing:-.035em;box-shadow:0 0 8px #dfb34b20}
+.footer-tiktok-row a>span:first-child{min-width:0;overflow-wrap:anywhere}
+.footer-tiktok-row a [data-footer-icon]>.icon{width:17px;height:17px}
+.footer-legal-row{display:flex;align-items:center;gap:26px;padding-top:22px;border-top:1px solid #9aadb563;color:#e6eef3}
+.footer-legal-row>button{display:flex;align-items:center;gap:11px;min-height:36px;padding:0;border:0;background:none;color:inherit;text-align:left;font-size:.87rem;line-height:1.4;font-weight:450}
+.footer-legal-row>button:hover{color:#f4ce78}
+.footer-legal-row>button [data-footer-icon]>.icon{width:26px;height:26px}
+.footer-copyright{margin:0 0 0 auto;color:#d7e3ea;font-size:.82rem;line-height:1.5;text-align:right}
+@media(min-width:768px) and (max-width:1050px){
+ .footer-main{gap:23px;grid-template-columns:minmax(0,.95fr) minmax(0,.8fr) minmax(0,1.25fr)}.footer-identity{padding-right:18px}.footer-quick{padding-right:15px}.site-footer h3{font-size:1.25rem;gap:9px}.site-footer [data-footer-icon]>.icon{width:27px;height:27px}.footer-tagline{font-size:.88rem}.footer-about{font-size:.9rem;line-height:1.6}.footer-quick>a{font-size:.92rem;gap:9px}.footer-phone-row{gap:9px}.footer-wa{width:36px;height:36px}.footer-wa img{width:28px;height:28px}.footer-phone{font-size:1.12rem;padding:7px 10px}.footer-mail-row{font-size:.89rem;gap:9px}.footer-tiktok-row{gap:9px}.footer-tiktok-icon{width:30px;height:35px}.footer-tiktok-row p{font-size:.88rem}.footer-tiktok-row a{font-size:.83rem;padding:6px 9px}.footer-legal-row{gap:19px}.footer-legal-row>button{font-size:.75rem;gap:8px}.footer-copyright{font-size:.73rem}
+}
+@media(max-width:767px){
+ .footer-wave{display:block;height:75px;margin-top:-5px;background-position:center 78%}
+ .site-footer{display:block;padding:7px 0 20px;margin:0 8px 12px;border-top:0;border-bottom-width:1.5px;border-radius:0 0 27px 27px;background:radial-gradient(ellipse at 0 100%,#18333d80,transparent 60%),#021724}
+ .footer-main{width:calc(100% - 28px);display:grid;grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);gap:25px 19px;padding:7px 0 24px}
+ .footer-identity{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);column-gap:17px;row-gap:5px;padding:0 0 21px;border-right:0;border-bottom:1px solid #9aadb530;min-width:0}
+ .footer-full-logo{grid-column:1;grid-row:1;align-self:end;width:100%;max-width:210px}
+ .footer-tagline{grid-column:1;grid-row:2;font-size:.68rem;line-height:1.35;margin:0;max-width:200px;color:#dbe7ec}
+ .footer-gold-rule{display:none}
+ .footer-about{grid-column:2;grid-row:1/3;align-self:center;font-size:.77rem;line-height:1.55;font-weight:400;margin:0;max-width:none}
+ .footer-quick{padding-right:10px;border-right:1px solid #b99a5240}
+ .site-footer h3{font-size:1rem;line-height:1.3;gap:7px;margin:0 0 17px;letter-spacing:-.035em}
+ .site-footer [data-footer-icon]>.icon{width:22px;height:22px}
+ .footer-quick>a{gap:8px;min-height:36px;margin-bottom:10px;font-size:.75rem;line-height:1.35}
+ .footer-quick>a [data-footer-icon]>.icon{width:21px;height:21px}
+ .footer-phone-row{gap:7px;margin-bottom:18px}
+ .footer-wa{width:27px;height:27px;border-width:1px}
+ .footer-wa img{width:21px;height:21px}
+ .footer-phone{padding:6px 8px;font-size:clamp(.73rem,3vw,1.1rem);line-height:1.3;border-width:1px;letter-spacing:-.035em}
+ .footer-mail-row{gap:8px;align-items:flex-start;margin-bottom:18px;font-size:.73rem;line-height:1.5}
+ .footer-mail-row [data-footer-icon]>.icon{width:21px;height:21px}
+ .footer-tiktok-row{gap:7px}
+ .footer-tiktok-icon{width:25px;height:29px;margin-top:4px}
+ .footer-tiktok-row p{font-size:.74rem;line-height:1.35;margin-bottom:8px}
+ .footer-tiktok-row a{max-width:100%;gap:5px;font-size:.7rem;line-height:1.4;padding:5px 8px;border-width:1px;letter-spacing:-.04em}
+ .footer-tiktok-row a [data-footer-icon]>.icon{width:13px;height:13px}
+ .footer-legal-row{width:calc(100% - 28px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 17px;padding-top:16px;border-color:#9aadb540}
+ .footer-legal-row>button{font-size:.68rem;line-height:1.4;gap:7px;min-height:34px;align-items:center}
+ .footer-legal-row>button [data-footer-icon]>.icon{width:21px;height:21px}
+ .footer-copyright{grid-column:1/-1;font-size:.65rem;line-height:1.5;text-align:center;margin:0;padding:0 28px 0 0}
+}
+@media(min-width:540px) and (max-width:767px){
+ .footer-wave{height:100px}.site-footer{margin-inline:12px;padding-top:12px;border-radius:0 0 35px 35px}.footer-main{width:calc(100% - 44px);gap:29px 27px;padding-bottom:29px}.footer-identity{column-gap:25px;padding-bottom:26px}.footer-full-logo{max-width:240px}.footer-tagline{font-size:.88rem}.footer-about{font-size:1rem}.site-footer h3{font-size:1.3rem;gap:10px}.site-footer [data-footer-icon]>.icon{width:28px;height:28px}.footer-quick>a{font-size:1rem;gap:11px;min-height:42px}.footer-quick>a [data-footer-icon]>.icon{width:26px;height:26px}.footer-wa{width:36px;height:36px}.footer-wa img{width:29px;height:29px}.footer-phone-row{gap:10px}.footer-phone{font-size:1.15rem;padding:7px 11px}.footer-mail-row{font-size:.93rem;gap:10px}.footer-mail-row [data-footer-icon]>.icon{width:27px;height:27px}.footer-tiktok-row{gap:10px}.footer-tiktok-icon{width:32px;height:37px}.footer-tiktok-row p{font-size:.95rem}.footer-tiktok-row a{font-size:.9rem;padding:6px 10px}.footer-legal-row{width:calc(100% - 44px);gap:18px 25px;padding-top:20px}.footer-legal-row>button{font-size:.88rem;gap:10px}.footer-legal-row>button [data-footer-icon]>.icon{width:27px;height:27px}.footer-copyright{font-size:.8rem}
+}
